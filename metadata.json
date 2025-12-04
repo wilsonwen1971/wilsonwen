@@ -1,0 +1,5 @@
+{
+  "name": "坤维指挥舱",
+  "description": "基于例外管理的总部食品安全指挥舱，具备实时风险分析与供应商审计功能。",
+  "requestFramePermissions": []
+}
